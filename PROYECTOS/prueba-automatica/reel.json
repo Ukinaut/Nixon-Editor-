@@ -1,0 +1,157 @@
+{
+  "nombre": "prueba-automatica",
+  "marca": "AITUE",
+  "producto": "PRO MAGNÉTICO",
+  "acento": "#43F4E4",
+  "fondo": "#051D34",
+  "telefono": "+34 638 09 37 64",
+  "web": "shop.es.aitue.net",
+  "aviso": "Para techos de acero compatibles.\nAntena y suscripción no incluidas.",
+  "variantes": {
+    "A": "¿Qué lo sujeta\nal techo?",
+    "B": "¿Cómo fijás tu\nStarlink Mini?"
+  },
+  "planos": [
+    [
+      "113331_",
+      8.12,
+      3,
+      1.05
+    ],
+    [
+      "DJI_20261212122826_0017_D.MP4",
+      35.46,
+      3.4,
+      1
+    ],
+    [
+      "DJI_20261212133356_0038_D.MP4",
+      7.15,
+      7.0,
+      1
+    ],
+    [
+      "DJI_20261212113855_0008_D.MP4",
+      7.45,
+      4.4,
+      1
+    ],
+    [
+      "DJI_20261212113331_0004_D.MP4",
+      7.54,
+      2.2,
+      1
+    ],
+    [
+      "DJI_20261212113331_0004_D.MP4",
+      11.21,
+      1.9,
+      1
+    ],
+    [
+      "123926.jpg",
+      0,
+      5,
+      1.25
+    ]
+  ],
+  "voz": [
+    [
+      3,
+      "DJI_20261212122826_0017_D.MP4",
+      35.46,
+      38.86,
+      "Porque su fijación es con cuatro imanes de neodimio."
+    ],
+    [
+      6.4,
+      "DJI_20261212133356_0038_D.MP4",
+      7.15,
+      14.15,
+      "AITUE te lo muestra, AITUE es una solución industrial integrada para la conectividad en movimiento."
+    ],
+    [
+      13.4,
+      "DJI_20261212113855_0008_D.MP4",
+      7.45,
+      11.850000000000001,
+      "Alimentación fácil, plug and play, directo a 12 voltios de tu vehículo."
+    ],
+    [
+      17.8,
+      "DJI_20261212113331_0004_D.MP4",
+      7.54,
+      9.74,
+      "Portátil, liviano, seguro."
+    ],
+    [
+      20.0,
+      "DJI_20261212113331_0004_D.MP4",
+      11.21,
+      13.110000000000001,
+      "Listo. ¡A navegar!"
+    ]
+  ],
+  "titulos": [
+    [
+      3.0,
+      4.7,
+      1380,
+      "Porque su fijación es\ncon cuatro imanes de"
+    ],
+    [
+      4.7,
+      6.4,
+      1380,
+      "neodimio."
+    ],
+    [
+      6.4,
+      8.733333333333334,
+      1380,
+      "AITUE te lo muestra,\nAITUE es una solución"
+    ],
+    [
+      8.733333333333334,
+      11.066666666666666,
+      1380,
+      "industrial integrada\npara la conectividad en"
+    ],
+    [
+      11.066666666666666,
+      13.4,
+      1380,
+      "movimiento."
+    ],
+    [
+      13.4,
+      15.600000000000001,
+      1380,
+      "Alimentación fácil, plug\nand play, directo a 12"
+    ],
+    [
+      15.600000000000001,
+      17.8,
+      1380,
+      "voltios de tu vehículo."
+    ],
+    [
+      17.8,
+      20.0,
+      1380,
+      "Portátil, liviano,\nseguro."
+    ],
+    [
+      20.0,
+      21.9,
+      1380,
+      "Listo. ¡A navegar!"
+    ]
+  ],
+  "apoyo": [
+    2.3320000000000016,
+    "113331_",
+    10.452,
+    10.712000000000002
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "rels-automaticos",
+  "version": "2.0.0",
+  "description": "Motor automático de edición de videos y reels (HyperFrames + FFmpeg + faster-whisper + Edge-TTS)",
+  "main": "index.js",
+  "scripts": {
+    "doctor": "hyperframes doctor",
+    "catalog": ".venv\\Scripts\\python.exe scripts\\indexar_grabacion.py",
+    "catalog:proxies": ".venv\\Scripts\\python.exe scripts\\indexar_grabacion.py --proxies",
+    "analyze": ".venv\\Scripts\\python.exe scripts\\analizar_referencias.py",
+    "tts": ".venv\\Scripts\\python.exe scripts\\tts_edge.py",
+    "transcribe": ".venv\\Scripts\\python.exe scripts\\transcribir.py",
+    "preview": "hyperframes preview",
+    "render:draft": "hyperframes render --quality draft --low-memory-mode",
+    "render:final": "hyperframes render --quality looks --low-memory-mode",
+    "reel": ".venv\\Scripts\\python.exe -X utf8 scripts\\reel.py",
+    "buscar": ".venv\\Scripts\\python.exe -X utf8 scripts\\director.py",
+    "producir": "npm run catalog && npm run analyze && npm run buscar && npm run reel"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "hyperframes": "^0.10.59"
+  }
+}

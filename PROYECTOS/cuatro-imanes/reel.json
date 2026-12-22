@@ -1,0 +1,175 @@
+{
+  "nombre": "AITUE Pro - Cuatro imanes",
+  "marca": "AITUE",
+  "producto": "PRO MAGNÉTICO",
+  "acento": "#43F4E4",
+  "fondo": "#051D34",
+  "telefono": "+34 638 09 37 64",
+  "web": "shop.es.aitue.net",
+  "aviso": "Para techos de acero compatibles.\nAntena y suscripción no incluidas.",
+  "variantes": {
+    "A": "¿Qué lo sujeta\nal techo?",
+    "B": "¿Cómo fijás tu\nStarlink Mini?"
+  },
+  "planos": [
+    [
+      "113331_",
+      8.12,
+      3,
+      1.05
+    ],
+    [
+      "122826_",
+      36.77,
+      2.6,
+      1.1
+    ],
+    [
+      "123821.jpg",
+      0,
+      2.4,
+      1.22
+    ],
+    [
+      "133356_",
+      8.4,
+      6,
+      1.12
+    ],
+    [
+      "113855_",
+      6.95,
+      3,
+      1
+    ],
+    [
+      "114232.mp4",
+      1.58,
+      3,
+      1
+    ],
+    [
+      "113331_",
+      7.44,
+      2.5,
+      1
+    ],
+    [
+      "113331_",
+      10.6,
+      2.5,
+      1
+    ],
+    [
+      "123926.jpg",
+      0,
+      5,
+      1.25
+    ]
+  ],
+  "voz": [
+    [
+      3.03,
+      "122826_",
+      37.59,
+      38.91,
+      "Cuatro imanes de neodimio"
+    ],
+    [
+      8.12,
+      "133356_",
+      8.52,
+      14.21,
+      "AITUE es una solución industrial integrada para la conectividad en movimiento"
+    ],
+    [
+      14.485,
+      "113855_",
+      7.435,
+      11.96,
+      "Alimentación fácil, plug and play, directo a 12 voltios de tu vehículo"
+    ],
+    [
+      20,
+      "113331_",
+      7.44,
+      9.77,
+      "Portátil, liviano, seguro"
+    ],
+    [
+      22.92,
+      "113331_",
+      11.02,
+      13.07,
+      "Listo. ¡A navegar!"
+    ]
+  ],
+  "titulos": [
+    [
+      3,
+      5.55,
+      1390,
+      "Cuatro imanes\nde neodimio"
+    ],
+    [
+      5.6,
+      8,
+      425,
+      "AITUE Pro Magnético\npara Starlink Mini"
+    ],
+    [
+      8.1,
+      10.05,
+      395,
+      "AITUE es una solución"
+    ],
+    [
+      10.05,
+      11.55,
+      395,
+      "industrial integrada"
+    ],
+    [
+      11.55,
+      14,
+      395,
+      "para la conectividad\nen movimiento."
+    ],
+    [
+      14.4,
+      15.6,
+      1450,
+      "Alimentación fácil,"
+    ],
+    [
+      15.6,
+      16.98,
+      1450,
+      "plug and play,"
+    ],
+    [
+      17,
+      19.5,
+      395,
+      "directo a 12 voltios\nde tu vehículo."
+    ],
+    [
+      20,
+      22.43,
+      1360,
+      "Portátil, liviano, seguro."
+    ],
+    [
+      22.95,
+      25,
+      1440,
+      "Listo. ¡A navegar!"
+    ]
+  ],
+  "apoyo": [
+    2.3320000000000016,
+    "113331_",
+    10.452,
+    10.712000000000002
+  ]
+}

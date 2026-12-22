@@ -1,0 +1,32 @@
+# Dependencias y entornos
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Cachés y renders temporales
+CACHE/
+PROYECTOS/*/renders/
+
+# Archivos multimedia pesados (19.8 GB en GRABACION/, referencias y exportaciones)
+GRABACION/*
+!GRABACION/.gitkeep
+REFERENCIAS/*
+!REFERENCIAS/.gitkeep
+EXPORTACION/*
+!EXPORTACION/.gitkeep
+
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.srt
+*.whisper.json
+
+# Sistema
+.DS_Store
+Thumbs.db
