@@ -15,6 +15,7 @@
     "render:final": "hyperframes render --quality looks --low-memory-mode",
     "reel": ".venv\\Scripts\\python.exe -X utf8 scripts\\reel.py",
     "buscar": ".venv\\Scripts\\python.exe -X utf8 scripts\\director.py",
+    "hf:build": ".venv\\Scripts\\python.exe -X utf8 scripts\\hf_builder.py",
     "producir": "npm run catalog && npm run analyze && npm run buscar && npm run reel"
   },
   "keywords": [],

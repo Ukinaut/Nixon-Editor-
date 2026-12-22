@@ -68,6 +68,8 @@ def main():
     parser.add_argument('--base',default='cuatro-imanes')
     parser.add_argument('--crear')
     parser.add_argument('--render',action='store_true')
+    parser.add_argument('--hyperframes',action='store_true')
+    parser.add_argument('--estilo',default='A,B,C')
     parser.add_argument('--transcribir',action='store_true')
     args=parser.parse_args()
     base=ROOT/'PROYECTOS'/args.base
@@ -103,5 +105,10 @@ def main():
     for f in ('logo.png','voces.txt'):shutil.copy2(base/f,target/f)
     save(target/'reel.json',cfg)
     save(target/'seleccion.json',results)
-    if args.render:sp.run([sys.executable,ROOT/'scripts/reel.py',args.crear],check=True)
+    if args.hyperframes:
+        cmd=[sys.executable,str(ROOT/'scripts/hf_builder.py'),args.crear,'--estilo',args.estilo]
+        if args.render:cmd.append('--render')
+        sp.run(cmd,check=True)
+    elif args.render:
+        sp.run([sys.executable,ROOT/'scripts/reel.py',args.crear],check=True)
 if __name__=='__main__':main()

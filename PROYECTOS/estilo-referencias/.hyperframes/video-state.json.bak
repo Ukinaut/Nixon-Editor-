@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "historyId": null,
+  "currentRevision": null,
+  "pendingChanges": true,
+  "files": {},
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "427f1c73-1241-499a-a914-6c35d6e535d7",
+      "completedAt": 1797941184337,
+      "output": "C:\\Users\\Ukina\\OneDrive\\Escritorio\\rels Automaticos\\EXPORTACION\\estilo-referencias\\EstiloRef - C (Kinetico).mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

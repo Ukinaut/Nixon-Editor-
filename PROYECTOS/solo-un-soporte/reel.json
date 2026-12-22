@@ -1,0 +1,164 @@
+{
+  "nombre": "AITUE Pro - Solo un soporte",
+  "marca": "AITUE",
+  "producto": "PRO MAGNÉTICO",
+  "acento": "#43F4E4",
+  "fondo": "#051D34",
+  "telefono": "+34 638 09 37 64",
+  "web": "shop.es.aitue.net",
+  "aviso": "Para techos de acero compatibles.\nAntena y suscripción no incluidas.",
+  "variantes": {
+    "A": "¿Es solo\nun soporte?",
+    "B": "¿Un soporte común\no un sistema pro?",
+    "C": "¿Starlink en el techo\nen segundos?"
+  },
+  "planos": [
+    [
+      "113331_",
+      8.12,
+      2.0,
+      1.05
+    ],
+    [
+      "133356_",
+      5.6,
+      1.0,
+      1.08
+    ],
+    [
+      "133356_",
+      8.4,
+      6.0,
+      1.12
+    ],
+    [
+      "122826_",
+      36.77,
+      3.0,
+      1.1
+    ],
+    [
+      "113331_",
+      9.2,
+      3.0,
+      1.05
+    ],
+    [
+      "113855_",
+      6.8,
+      6.0,
+      1.02
+    ],
+    [
+      "113331_",
+      10.1,
+      3.0,
+      1.0
+    ],
+    [
+      "123926.jpg",
+      0,
+      6.0,
+      1.25
+    ]
+  ],
+  "voz": [
+    [
+      2.05,
+      "133356_",
+      5.75,
+      6.55,
+      "Creo que no"
+    ],
+    [
+      3.1,
+      "133356_",
+      8.52,
+      14.21,
+      "AITUE es una solución industrial integrada para la conectividad en movimiento"
+    ],
+    [
+      9.2,
+      "122826_",
+      37.59,
+      38.91,
+      "Cuatro imanes de neodimio"
+    ],
+    [
+      15.2,
+      "113855_",
+      7.435,
+      11.96,
+      "Alimentación fácil, plug and play, directo a 12 voltios de tu vehículo"
+    ],
+    [
+      21.3,
+      "113331_",
+      11.02,
+      13.07,
+      "Listo. ¡A navegar!"
+    ]
+  ],
+  "titulos": [
+    [
+      2.05,
+      3.0,
+      1390,
+      "Creo que no."
+    ],
+    [
+      3.1,
+      5.1,
+      395,
+      "AITUE es una solución"
+    ],
+    [
+      5.1,
+      6.8,
+      395,
+      "industrial integrada"
+    ],
+    [
+      6.8,
+      9.0,
+      395,
+      "para la conectividad\nen movimiento."
+    ],
+    [
+      9.1,
+      12.0,
+      1390,
+      "Cuatro imanes\nde neodimio."
+    ],
+    [
+      15.1,
+      16.7,
+      1450,
+      "Alimentación fácil,"
+    ],
+    [
+      16.7,
+      18.3,
+      1450,
+      "plug and play,"
+    ],
+    [
+      18.3,
+      20.9,
+      395,
+      "directo a 12 voltios\nde tu vehículo."
+    ],
+    [
+      21.2,
+      24.0,
+      1440,
+      "Listo. ¡A navegar!"
+    ]
+  ],
+  "apoyo": [
+    12.5,
+    "113331_",
+    10.452,
+    10.712
+  ]
+}

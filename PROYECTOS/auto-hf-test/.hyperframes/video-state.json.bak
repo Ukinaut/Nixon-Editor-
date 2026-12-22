@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "historyId": null,
+  "currentRevision": null,
+  "pendingChanges": true,
+  "files": {},
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8ea86b2c-0534-4151-8e53-cb130a0fb38d",
+      "completedAt": 1797941654431,
+      "output": "C:\\Users\\Ukina\\OneDrive\\Escritorio\\rels Automaticos\\EXPORTACION\\auto-hf-test\\auto-hf-test - A.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  }
+}

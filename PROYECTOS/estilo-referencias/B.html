@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #101010; font-family: 'Segoe UI', Arial, sans-serif; }
+    .comp { position: relative; width: 1080px; height: 1920px; background: #101010; overflow: hidden; }
+    .clip { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; filter: contrast(1.08) saturate(1.06); }
+
+    .vignette { position: absolute; inset: 0; background: radial-gradient(circle at center, transparent 45%, rgba(16,16,16,0.78) 100%); pointer-events: none; z-index: 10; }
+    .crimson-beams { position: absolute; inset: -120px; background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(225,29,72,0.28) 0deg 6deg, transparent 6deg 18deg); mix-blend-mode: screen; z-index: 15; }
+    .flash { position: absolute; inset: 0; background: radial-gradient(circle, rgba(255,255,255,0.9), rgba(225,29,72,0.5)); z-index: 25; pointer-events: none; }
+    .trailer-hook { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; z-index: 22; padding: 80px; background: rgba(16, 16, 16, 0.35); }
+    .trailer-kicker { color: #F43F5E; font-size: 32px; font-weight: 900; letter-spacing: 6px; margin-bottom: 18px; }
+    .trailer-title { color: #FFFFFF; font-size: 86px; font-weight: 900; line-height: 1.02; text-transform: uppercase; text-shadow: 0 10px 40px rgba(225,29,72,0.65); }
+
+    .karaoke-stage { position: absolute; left: 56px; right: 56px; bottom: 290px; height: 140px; display: flex; align-items: center; justify-content: center; z-index: 30; pointer-events: none; }
+    .k-group { position: absolute; display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 14px; padding: 10px 22px; }
+    .kw { display: inline-block; font-size: 56px; font-weight: 900; line-height: 1.15; text-transform: uppercase; text-shadow: 0 6px 24px rgba(0,0,0,0.95), 0 0 18px rgba(225,29,72,0.55); }
+
+    .outro { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16,16,16,0.2) 0%, rgba(80,16,16,0.72) 60%, #101010 100%); display: flex; flex-direction: column; justify-content: flex-end; padding: 90px 76px 210px; z-index: 30; }
+    .outro-badge { color: #FB7185; font-size: 30px; font-weight: 900; letter-spacing: 5px; margin-bottom: 18px; }
+    .outro-h { color: #FFFFFF; font-size: 74px; font-weight: 900; line-height: 1.05; margin-bottom: 24px; }
+    .outro-cta { color: #FFFFFF; background: #E11D48; align-self: flex-start; padding: 18px 34px; border-radius: 14px; font-size: 36px; font-weight: 900; margin-bottom: 16px; }
+    .outro-sub { color: #E4E4E7; font-size: 28px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="comp" data-composition-id="root" data-width="1080" data-height="1920" data-fps="30" data-start="0" data-duration="30">
+    <audio id="main-audio" src="./audio.mp3" data-start="0" data-duration="30"></audio>
+
+    <video id="v-01" class="clip zoom" src="./clips/c01_techo_rojo.mp4" data-start="0" data-duration="2.0" muted></video>
+    <div id="beams" class="crimson-beams" data-start="0" data-duration="2.0"></div>
+    <div id="hook" class="trailer-hook" data-start="0" data-duration="2.0">
+      <div class="trailer-kicker">AITUE · PRO MAGNÉTICO</div>
+      <div class="trailer-title">¿ES SOLO UN<br>SOPORTE?</div>
+    </div>
+
+    <video id="v-02" class="clip zoom" src="./clips/c02_alejandro.mp4" data-start="2.0" data-duration="1.0" muted></video>
+    <div id="f-1" class="flash" data-start="2.0" data-duration="0.18"></div>
+    <video id="v-03" class="clip zoom" src="./clips/c03_embalse_1.mp4" data-start="3.0" data-duration="2.2" muted></video>
+    <video id="v-04" class="clip zoom" src="./clips/c04_embalse_2.mp4" data-start="5.2" data-duration="2.0" muted></video>
+    <video id="v-05" class="clip zoom" src="./clips/c05_embalse_3.mp4" data-start="7.2" data-duration="1.8" muted></video>
+    <video id="v-06" class="clip zoom" src="./clips/c06_imanes_1.mp4" data-start="9.0" data-duration="1.5" muted></video>
+    <div id="f-2" class="flash" data-start="9.0" data-duration="0.18"></div>
+    <video id="v-07" class="clip zoom" src="./clips/c07_imanes_2.mp4" data-start="10.5" data-duration="1.5" muted></video>
+    <video id="v-08" class="clip zoom" src="./clips/c08_contacto_1.mp4" data-start="12.0" data-duration="1.5" muted></video>
+    <div id="f-3" class="flash" data-start="12.0" data-duration="0.18"></div>
+    <video id="v-09" class="clip zoom" src="./clips/c09_contacto_2.mp4" data-start="13.5" data-duration="1.5" muted></video>
+    <video id="v-10" class="clip zoom" src="./clips/c10_cable_1.mp4" data-start="15.0" data-duration="2.0" muted></video>
+    <video id="v-11" class="clip zoom" src="./clips/c11_cable_2.mp4" data-start="17.0" data-duration="2.0" muted></video>
+    <video id="v-12" class="clip zoom" src="./clips/c12_cable_3.mp4" data-start="19.0" data-duration="2.0" muted></video>
+    <video id="v-13" class="clip zoom" src="./clips/c13_listo_1.mp4" data-start="21.0" data-duration="1.5" muted></video>
+    <div id="f-4" class="flash" data-start="21.0" data-duration="0.18"></div>
+    <video id="v-14" class="clip zoom" src="./clips/c14_listo_2.mp4" data-start="22.5" data-duration="1.5" muted></video>
+    <video id="v-15" class="clip" src="./clips/c15_cierre.mp4" data-start="24.0" data-duration="6.0" muted></video>
+
+    <div id="vignette" class="vignette" data-start="0" data-duration="30"></div>
+
+    <div id="karaoke-stage" class="karaoke-stage" data-accent="#FB7185"></div>
+
+    <div id="outro" class="outro" data-start="24.0" data-duration="6.0">
+      <div class="outro-badge">AITUE · CONECTIVIDAD MÓVIL</div>
+      <div class="outro-h">¿Encaja en tu vehículo?</div>
+      <div class="outro-cta">WhatsApp · +34 638 09 37 64</div>
+      <div class="outro-sub">shop.es.aitue.net</div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="./timeline.js"></script>
+</body>
+</html>

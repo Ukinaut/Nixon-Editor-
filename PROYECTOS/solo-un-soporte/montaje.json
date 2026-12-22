@@ -1,0 +1,82 @@
+[
+  {
+    "inicio": 0,
+    "archivo": "DJI_20261212113331_0004_D.MP4",
+    "entrada": 8.12,
+    "duracion": 2.0,
+    "movimiento": 9.06,
+    "salida": 13.92,
+    "luz": 96.52,
+    "transicion": "corte"
+  },
+  {
+    "inicio": 2.0,
+    "archivo": "DJI_20261212133356_0038_D.MP4",
+    "entrada": 5.6,
+    "duracion": 1.0,
+    "movimiento": 1.15,
+    "salida": 0.76,
+    "luz": 127.87,
+    "transicion": "corte"
+  },
+  {
+    "inicio": 3.0,
+    "archivo": "DJI_20261212133356_0038_D.MP4",
+    "entrada": 8.4,
+    "duracion": 6.0,
+    "movimiento": 1.75,
+    "salida": 0.9,
+    "luz": 128.84,
+    "transicion": "fundido"
+  },
+  {
+    "inicio": 9.0,
+    "archivo": "DJI_20261212122826_0017_D.MP4",
+    "entrada": 36.77,
+    "duracion": 3.0,
+    "movimiento": 2.53,
+    "salida": 2.28,
+    "luz": 119.15,
+    "transicion": "fundido"
+  },
+  {
+    "inicio": 12.0,
+    "archivo": "DJI_20261212113331_0004_D.MP4",
+    "entrada": 9.2,
+    "duracion": 3.0,
+    "movimiento": 10.91,
+    "salida": 10.58,
+    "luz": 101.88,
+    "transicion": "corte"
+  },
+  {
+    "inicio": 15.0,
+    "archivo": "DJI_20261212113855_0008_D.MP4",
+    "entrada": 6.8,
+    "duracion": 6.0,
+    "movimiento": 9.22,
+    "salida": 11.25,
+    "luz": 109.76,
+    "transicion": "corte"
+  },
+  {
+    "inicio": 21.0,
+    "archivo": "DJI_20261212113331_0004_D.MP4",
+    "entrada": 10.1,
+    "duracion": 3.0,
+    "movimiento": 9.0,
+    "salida": 6.46,
+    "luz": 104.49,
+    "transicion": "corte"
+  },
+  {
+    "inicio": 24.0,
+    "archivo": "20261212_123926.jpg",
+    "entrada": 0,
+    "duracion": 6.0,
+    "movimiento": 1.38,
+    "salida": 1.1,
+    "luz": 113.69,
+    "transicion": "corte"
+  }
+]

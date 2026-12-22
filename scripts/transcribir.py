@@ -8,8 +8,17 @@ Uso:
 import argparse
 import json
 import os
+import subprocess
 from pathlib import Path
+import numpy as np
 from faster_whisper import WhisperModel
+from motor import tool
+
+
+def cargar_audio_ffmpeg(ruta: Path, sr: int = 16000) -> np.ndarray:
+    cmd = [tool("ffmpeg"), "-nostdin", "-v", "error", "-i", str(ruta), "-vn", "-ar", str(sr), "-ac", "1", "-f", "f32le", "-"]
+    raw = subprocess.check_output(cmd)
+    return np.frombuffer(raw, np.float32)
 
 
 def formato_srt_tiempo(segundos: float) -> str:
@@ -25,6 +34,7 @@ def main() -> None:
     parser.add_argument("entrada", type=Path, help="Ruta al archivo de audio o video")
     parser.add_argument("--idioma", type=str, default="es", help="Código de idioma (ej: es, en)")
     parser.add_argument("--modelo", type=str, default="small", help="Modelo: tiny, base, small, medium, large-v3")
+    parser.add_argument("--device", type=str, default="cpu", help="Dispositivo: cpu o cuda")
     parser.add_argument("--compute-type", type=str, default="int8", help="Precisión: int8 (CPU/baja RAM), float16 (GPU)")
     parser.add_argument("--threads", type=int, default=max(2, (os.cpu_count() or 4) // 2), help="Hilos de CPU")
     parser.add_argument("--salida-dir", type=Path, default=None, help="Carpeta de salida (por defecto junto al archivo)")
@@ -39,12 +49,13 @@ def main() -> None:
 
     model = WhisperModel(
         args.modelo,
-        device="auto",
+        device=args.device,
         compute_type=args.compute_type,
         cpu_threads=args.threads,
     )
+    audio = cargar_audio_ffmpeg(args.entrada)
     segmentos_iter, info = model.transcribe(
-        str(args.entrada),
+        audio,
         language=args.idioma,
         word_timestamps=True,
         vad_filter=True,

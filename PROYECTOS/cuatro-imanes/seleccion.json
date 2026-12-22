@@ -1,4 +1,20 @@
 {
+  "Conectividad satelital movil segura": [
+    {
+      "archivo": "DJI_20261212113256_0003_D.MP4",
+      "inicio": 8.86,
+      "fin": 13.3,
+      "texto": "Conectividad satelital móvil, segura y confiable en toda España.",
+      "puntos": 6.92
+    },
+    {
+      "archivo": "DJI_20261212113256_0003_D.MP4",
+      "inicio": 6.84,
+      "fin": 13.3,
+      "texto": "Llegó el momento de estar conectados siempre. Conectividad satelital móvil, segura y confiable en toda España.",
+      "puntos": 6.08
+    }
+  ],
   "Cuatro imanes de neodimio": [
     {
       "archivo": "DJI_20261212122826_0017_D.MP4",
@@ -29,25 +45,16 @@
       "puntos": 4.8
     }
   ],
-  "AITUE es una solución industrial integrada para la conectividad en movimiento": [
-    {
-      "archivo": "DJI_20261212133356_0038_D.MP4",
-      "inicio": 7.15,
-      "fin": 14.2,
-      "texto": "AITUE te lo muestra, AITUE es una solución industrial integrada para la conectividad en movimiento.",
-      "puntos": 6.2
-    }
-  ],
-  "Alimentación fácil, plug and play, directo a 12 voltios de tu vehículo": [
+  "Alimentacion facil plug and play directo a 12 voltios": [
     {
       "archivo": "DJI_20261212113855_0008_D.MP4",
       "inicio": 7.45,
       "fin": 11.87,
       "texto": "Alimentación fácil, plug and play, directo a 12 voltios de tu vehículo.",
-      "puntos": 9.56
+      "puntos": 6.56
     }
   ],
-  "Portátil, liviano, seguro": [
+  "Portatil liviano seguro": [
     {
       "archivo": "DJI_20261212113331_0004_D.MP4",
       "inicio": 7.54,
@@ -77,7 +84,7 @@
       "puntos": 5.16
     }
   ],
-  "Listo. ¡A navegar!": [
+  "Listo a navegar": [
     {
       "archivo": "DJI_20261212113331_0004_D.MP4",
       "inicio": 11.21,

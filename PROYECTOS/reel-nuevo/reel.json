@@ -1,0 +1,126 @@
+{
+  "nombre": "reel-nuevo",
+  "marca": "AITUE",
+  "producto": "PRO MAGNÉTICO",
+  "acento": "#43F4E4",
+  "fondo": "#051D34",
+  "telefono": "+34 638 09 37 64",
+  "web": "shop.es.aitue.net",
+  "aviso": "Para techos de acero compatibles.\nAntena y suscripción no incluidas.",
+  "variantes": {
+    "A": "¿Qué lo sujeta\nal techo?",
+    "B": "¿Cómo fijás tu\nStarlink Mini?"
+  },
+  "planos": [
+    [
+      "113331_",
+      8.12,
+      3,
+      1.05
+    ],
+    [
+      "DJI_20261212113256_0003_D.MP4",
+      8.86,
+      4.4,
+      1
+    ],
+    [
+      "DJI_20261212113331_0004_D.MP4",
+      3.91,
+      2.3,
+      1
+    ],
+    [
+      "DJI_20261212122826_0017_D.MP4",
+      24.91,
+      4.4,
+      1
+    ],
+    [
+      "DJI_20261212113331_0004_D.MP4",
+      11.21,
+      1.9,
+      1
+    ],
+    [
+      "123926.jpg",
+      0,
+      5,
+      1.25
+    ]
+  ],
+  "voz": [
+    [
+      3,
+      "DJI_20261212113256_0003_D.MP4",
+      8.86,
+      13.26,
+      "Conectividad satelital móvil, segura y confiable en toda España."
+    ],
+    [
+      7.4,
+      "DJI_20261212113331_0004_D.MP4",
+      3.91,
+      6.21,
+      "Fácil de instalar. Totalmente seguro."
+    ],
+    [
+      9.7,
+      "DJI_20261212122826_0017_D.MP4",
+      24.91,
+      29.310000000000002,
+      "Starlink, porque su peso total no supera los tres kilos con equipo"
+    ],
+    [
+      14.1,
+      "DJI_20261212113331_0004_D.MP4",
+      11.21,
+      13.110000000000001,
+      "Listo. ¡A navegar!"
+    ]
+  ],
+  "titulos": [
+    [
+      3.0,
+      5.2,
+      1380,
+      "Conectividad satelital\nmóvil, segura y"
+    ],
+    [
+      5.2,
+      7.4,
+      1380,
+      "confiable en toda\nEspaña."
+    ],
+    [
+      7.4,
+      9.7,
+      1380,
+      "Fácil de instalar.\nTotalmente seguro."
+    ],
+    [
+      9.7,
+      11.899999999999999,
+      1380,
+      "Starlink, porque su peso\ntotal no supera los tres"
+    ],
+    [
+      11.899999999999999,
+      14.1,
+      1380,
+      "kilos con equipo"
+    ],
+    [
+      14.1,
+      16.0,
+      1380,
+      "Listo. ¡A navegar!"
+    ]
+  ],
+  "apoyo": [
+    2.3320000000000016,
+    "113331_",
+    10.452,
+    10.712000000000002
+  ]
+}

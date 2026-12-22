@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "historyId": null,
+  "currentRevision": null,
+  "pendingChanges": true,
+  "files": {},
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8fb63aeb-39d7-41bf-9746-81e20e9f41d9",
+      "completedAt": 1797942014857,
+      "output": "C:\\Users\\Ukina\\OneDrive\\Escritorio\\rels Automaticos\\EXPORTACION\\aitue-directo\\aitue-directo - C.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

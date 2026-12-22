@@ -1,0 +1,52 @@
+{
+  "Conectividad satelital movil segura": [
+    {
+      "archivo": "DJI_20261212113256_0003_D.MP4",
+      "inicio": 8.86,
+      "fin": 13.3,
+      "texto": "Conectividad satelital móvil, segura y confiable en toda España.",
+      "puntos": 6.92
+    },
+    {
+      "archivo": "DJI_20261212113256_0003_D.MP4",
+      "inicio": 6.84,
+      "fin": 13.3,
+      "texto": "Llegó el momento de estar conectados siempre. Conectividad satelital móvil, segura y confiable en toda España.",
+      "puntos": 6.08
+    }
+  ],
+  "Facil de instalar totalmente seguro": [
+    {
+      "archivo": "DJI_20261212113331_0004_D.MP4",
+      "inicio": 3.91,
+      "fin": 6.26,
+      "texto": "Fácil de instalar. Totalmente seguro.",
+      "puntos": 10.4
+    },
+    {
+      "archivo": "DJI_20261212113401_0005_D.MP4",
+      "inicio": 19.64,
+      "fin": 24.4,
+      "texto": "equipo seguro, industrializado, fácil de instalar, totalmente...",
+      "puntos": 2.16
+    }
+  ],
+  "peso total no supera los tres kilos": [
+    {
+      "archivo": "DJI_20261212122826_0017_D.MP4",
+      "inicio": 24.91,
+      "fin": 29.38,
+      "texto": "Starlink, porque su peso total no supera los tres kilos con equipo",
+      "puntos": 4.56
+    }
+  ],
+  "Listo a navegar": [
+    {
+      "archivo": "DJI_20261212113331_0004_D.MP4",
+      "inicio": 11.21,
+      "fin": 13.17,
+      "texto": "Listo. ¡A navegar!",
+      "puntos": 10.64
+    }
+  ]
+}
